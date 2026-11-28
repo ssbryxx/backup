@@ -1,0 +1,4 @@
+config/themes/current
+.qmlls.ini
+*.log
+*.bak-*
